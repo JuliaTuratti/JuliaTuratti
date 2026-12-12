@@ -60,7 +60,7 @@
 
 ## ❦ Projetos em destaque
 
-### 📚 Literary Website
+### 📚 Site Literário
 
 Um site dedicado ao universo literário, desenvolvido para unir criatividade, literatura e desenvolvimento web.
 
@@ -79,27 +79,30 @@ Projeto acadêmico desenvolvido em equipe com o objetivo de facilitar o acesso d
 **Tech Stack:** HTML · CSS · JavaScript · Java · Spring Boot · PostgreSQL · Groq API
 
 
-## ❦ Estatísticas do GitHub
-
-<div align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=JuliaTuratti&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D4A574&text_color=F2E4E7&icon_color=B23A48"/>
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuliaTuratti&layout=compact&hide_border=true&bg_color=0D1117&title_color=D4A574&text_color=F2E4E7"/>
-
-</div>
-
-<div align="center">
-
-<img width="70%" src="https://streak-stats.demolab.com?user=JuliaTuratti&hide_border=true&background=0D1117&ring=B23A48&fire=D4A574&currStreakLabel=D4A574&sideLabels=F2E4E7&dates=C9A9AF&currStreakNum=F2E4E7&sideNums=F2E4E7"/>
-
-</div>
-
 ## ❦ Gráfico de contribuições
 
 <div align="center">
 
-<img width="100%" src="https://github-readmeactivitygraph.vercel.app/graphusername=JuliaTuratti&bg_color=0D1117&color=D4A574&line=B23A48&point=F2E4E7&area=true&area_color=722F37&hide_border=true&custom_title=Minhas%20contribuições"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=JuliaTuratti&bg_color=0D1117&color=D4A574&line=B23A48&point=F2E4E7&area=true&area_color=722F37&hide_border=true&custom_title=Minhas%20contribuicoes"/>
+
+</div>
+
+
+## ❦ Estatísticas do GitHub
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=JuliaTuratti&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D4A574&text_color=F2E4E7&icon_color=B23A48&locale=pt-br"/>
+
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuliaTuratti&layout=compact&hide_border=true&bg_color=0D1117&title_color=D4A574&text_color=F2E4E7&locale=pt-br"/>
+
+</div>
+
+<div align="center">
+
+<img width="70%" src="https://streak-stats.demolab.com?user=JuliaTuratti&hide_border=true&background=0D1117&ring=B23A48&fire=D4A574&currStreakLabel=D4A574&sideLabels=F2E4E7&dates=C9A9AF&currStreakNum=F2E4E7&sideNums=F2E4E7&locale=pt_BR"/>
+
+</div>
 
 </div>
 
