@@ -13,7 +13,7 @@
 
 </div>
 
----
+
 
 ## ❦ Linguagens e tecnologias
 
@@ -27,7 +27,7 @@
 
 </div>
 
-### ✦ Ferramentas e plataformas
+## ✦ Ferramentas e plataformas
 
 <div align="center">
 
@@ -38,7 +38,7 @@
 
 </div>
 
----
+
 
 ## ❦ Atualmente estudando e explorando
 
@@ -57,7 +57,6 @@
 - Aprofundando meus conhecimentos em bancos de dados e SQL.
 - Desenvolvendo novos projetos para meu portfólio.
 
----
 
 ## ❦ Projetos em destaque
 
@@ -79,9 +78,6 @@ Projeto acadêmico desenvolvido em equipe com o objetivo de facilitar o acesso d
 
 **Tech Stack:** HTML · CSS · JavaScript · Java · Spring Boot · PostgreSQL · Groq API
 
-[View project](https://github.com/Fremaan3110/AcessoFacil-ODS16)
-
----
 
 ## ❦ Estatísticas do GitHub
 
@@ -99,10 +95,6 @@ Projeto acadêmico desenvolvido em equipe com o objetivo de facilitar o acesso d
 
 </div>
 
----
-
-## ❦ Contribution Graph
-
 ## ❦ Gráfico de contribuições
 
 <div align="center">
@@ -111,7 +103,6 @@ Projeto acadêmico desenvolvido em equipe com o objetivo de facilitar o acesso d
 
 </div>
 
----
 
 ## ❦ Além do código
 
@@ -131,7 +122,6 @@ Projeto acadêmico desenvolvido em equipe com o objetivo de facilitar o acesso d
 
 </div>
 
----
 
 ## ❦ Conecte-se comigo
 
