@@ -15,22 +15,6 @@
 
 ---
 
-## ❦ Sobre mim
-
-Olá! Sou Julia, formada em Biomedicina e estudante de Análise e Desenvolvimento de Sistemas.
-
-Sou apaixonada por tecnologia, ciência e criatividade. Atualmente, estou construindo minha trajetória na área de desenvolvimento, explorando diferentes linguagens, ferramentas e possibilidades.
-
-- 🎓 Graduada em Biomedicina e graduanda em ADS.
-- 💻 Interesse em Front-end, Back-end e Desenvolvimento de Software.
-- 🧬 Interesse em Bioinformática e na integração entre ciência e tecnologia.
-- 🌱 Em constante aprendizado e desenvolvimento de projetos pessoais.
-- 🚀 Em busca de uma oportunidade de estágio na área de tecnologia.
-- 📚 Apaixonada por literatura, especialmente fantasia e mistério.
-- 🎮 Gamer nas horas vagas.
-
----
-
 ## ❦ Linguagens e tecnologias
 
 <div align="center">
