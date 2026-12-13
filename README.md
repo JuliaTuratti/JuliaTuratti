@@ -51,13 +51,6 @@
 
 </div>
 
-- Aprimorando meus conhecimentos em JavaScript e lógica de programação.
-- Explorando React e o desenvolvimento Front-end moderno.
-- Iniciando os estudos em Python para desenvolvimento e análise de dados.
-- Aprofundando meus conhecimentos em bancos de dados e SQL.
-- Desenvolvendo novos projetos para meu portfólio.
-
-
 ## ❦ Projetos em destaque
 
 ### 📚 Site Literário
@@ -105,17 +98,6 @@ Projeto acadêmico desenvolvido em equipe com o objetivo de facilitar o acesso d
 </div>
 
 </div>
-
-
-## ❦ Além do código
-
-- 📖 Literatura, mundos fantásticos e personagens fictícios.
-- 🎮 Resident Evil, Overwatch e outros jogos.
-- 🎬 Filmes, séries e animes.
-- 🧬 Ciência, tecnologia e bioinformática.
-- 🥀 Criatividade, curiosidade e aprendizado constante.
-
-<div align="center">
 
 <p>✦ ────────── ❦ ────────── ✦</p>
 
