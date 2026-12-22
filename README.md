@@ -72,15 +72,6 @@ Projeto acadêmico desenvolvido em equipe com o objetivo de facilitar o acesso d
 [View project](https://github.com/Fremaan3110/AcessoFacil-ODS16)
 
 
-## ❦ Gráfico de contribuições
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=JuliaTuratti&bg_color=0D1117&color=D4A574&line=B23A48&point=F2E4E7&area=true&area_color=722F37&hide_border=true&custom_title=Minhas%20contribuicoes"/>
-
-</div>
-
-
 ## ❦ Estatísticas do GitHub
 
 <div align="center">
@@ -98,6 +89,16 @@ Projeto acadêmico desenvolvido em equipe com o objetivo de facilitar o acesso d
 </div>
 
 </div>
+
+
+## ❦ Minhas contribuições
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/JuliaTuratti/JuliaTuratti/output/github-snake.svg" alt="Cobrinha de contribuições"/>
+
+</div>
+
 
 <p>✦ ────────── ❦ ────────── ✦</p>
 
