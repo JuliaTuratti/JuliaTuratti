@@ -59,6 +59,8 @@ Um site dedicado ao universo literário, desenvolvido para unir criatividade, li
 
 **Tech Stack:** HTML · CSS
 
+[Visualizar site](https://juliaturatti.github.io/site-literario/)
+
 <!-- Adicione aqui o link do seu site literário -->
 
 ### 💻 Acesso Fácil — ODS 16
@@ -69,7 +71,7 @@ Projeto acadêmico desenvolvido em equipe com o objetivo de facilitar o acesso d
 
 **Tech Stack:** HTML · CSS · JavaScript · Java · Spring Boot · PostgreSQL · Groq API
 
-[View project](https://github.com/Fremaan3110/AcessoFacil-ODS16)
+[Visualizar projeto](https://github.com/Fremaan3110/AcessoFacil-ODS16)
 
 
 ## ❦ Estatísticas do GitHub
@@ -99,7 +101,7 @@ Projeto acadêmico desenvolvido em equipe com o objetivo de facilitar o acesso d
 
 </div>
 
-
+<div align="center">
 <p>✦ ────────── ❦ ────────── ✦</p>
 
 <i>Every great story starts with a single line — so does every great program.</i>
