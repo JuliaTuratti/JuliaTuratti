@@ -65,8 +65,6 @@ Um site dedicado ao universo literário, desenvolvido para unir criatividade, li
 
 Projeto acadêmico desenvolvido em equipe com o objetivo de facilitar o acesso da população aos serviços públicos utilizando inteligência artificial.
 
-*An academic team project designed to improve access to public services through artificial intelligence.*
-
 **Minha contribuição:** Desenvolvimento Front-end e integração com a API.
 
 **Tech Stack:** HTML · CSS · JavaScript · Java · Spring Boot · PostgreSQL · Groq API
